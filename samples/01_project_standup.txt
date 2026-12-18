@@ -1,0 +1,5 @@
+Quick sync for Thembisa Weekend School LMS - Monday 14 Dec.
+Boitumelo will finish the PostgreSQL schema migration and push the PR by Wednesday 17 Dec.
+Thabo needs to test the login endpoint and send back any validation bugs before Thursday afternoon.
+Naledi mentioned she can review the React dashboard layout sometime next week, no hard deadline yet.
+Also remember to double-check that no .env files are staged before we merge into main.

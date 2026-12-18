@@ -1,0 +1,5 @@
+Exam prep notes - Advanced Java & Databases:
+- Re-do the JDBC connection pooling lab (high priority, due tomorrow 18:00).
+- Summarize Chapter 5 normalization rules (Boitumelo, by Sunday).
+- Group study call with Lerato moved to Tuesday 10:00, need to prepare 3 practice questions beforehand.
+- Optional: watch the Docker networking recap video if there's time left over the weekend.
